@@ -12,7 +12,7 @@ const Hero = () => {
   return (
     <section 
       id="inicio" 
-      className="min-h-screen bg-slate-900 flex items-start justify-center relative overflow-hidden pt-32 md:pt-40"
+      className="min-h-screen bg-slate-900 flex items-start justify-center relative overflow-hidden pt-32 md:pt-40 pb-24 md:pb-32"
     >
       {/* Background Image */}
       <div 
@@ -49,7 +49,7 @@ const Hero = () => {
           </button>
         </div>
         
-        <div className="mt-12">
+        <div className="mt-12 mb-12 md:mb-16">
           <button
             onClick={() => scrollToSection('especialidades')}
             className="text-yellow-500 hover:text-yellow-400 transition-colors duration-200 animate-bounce"
